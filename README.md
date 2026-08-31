@@ -1,16 +1,30 @@
-## Hi there 👋
+# BoringChat
 
-<!--
-**boringchat-io/boringchat-io** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**给外贸企业官网装上 AI 销售助理：7×24 小时，把海外买家咨询变成询盘。**
 
-Here are some ideas to get you started:
+> BoringChat turns overseas buyers' website questions into qualified inquiries — 24/7, in your buyer's language.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 官网：<https://boringchat.io>
+
+## 我们做什么
+
+- **零负担接入**：填一个网址，自动读懂你的官网，给你的独立站嵌入一行代码的 AI 聊天组件
+- **买家的语言应答**：面向欧美 / 中东 / 东南亚买家，买家时区 7×24 在线，深夜咨询不再没人理
+- **不止回答，更要询盘**：AI 在对话中主动捕获联系方式与采购意向，生成结构化询盘；低置信问题诚实转人工，绝不乱答
+- **中文后台闭环**：AI 接管第一轮对话，你在中文管理后台跟进询盘，通过邮件回复买家
+
+## 适合谁
+
+- B2B 外贸工厂、贸易公司、SOHO 出口商
+- 有英文官网（或正在建站），买家咨询常因时差、人手而流失
+- 不想雇英语客服，也想把广告引来的流量接住
+
+## 为什么是 BoringChat
+
+通用 AI chatbot 优化的是"回答准确率"，我们优化的是"**询盘转化率**"。
+老板要的不是 chatbot，是多出来的询盘。
+
+## 联系我们
+
+首批 **10 家设计伙伴**招募中（白手套接入服务 + 早鸟价）。
+👉 前往 <https://boringchat.io> 提交申请，我们会尽快通过邮件与你联系。
